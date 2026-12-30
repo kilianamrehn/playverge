@@ -242,5 +242,6 @@ var I={"lang": "it"};
 })();
 
 </script>
+<script>/* merkt sich die im Sprachmenue gewaehlte Sprache */(function(){var m=document.getElementById("lmenu");if(m)m.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[hreflang]");if(a)try{localStorage.setItem("verge_sprache",a.getAttribute("hreflang").toLowerCase().split("-")[0])}catch(x){}})})();</script>
 </body>
 </html>
