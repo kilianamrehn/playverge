@@ -317,7 +317,7 @@ h2{font-family:var(--serif);font-weight:500;font-size:33px;line-height:1.08;marg
     <div class="nm">Verge Play</div>
     <div class="sm"><b class="rt-stars"><i class="sb">★★★★★</i><i class="sf" style="width:100%">★★★★★</i></b> <span><span class="rt-count">25</span> App Store değerlendirmesi</span></div>
   </div>
-  <a class="go" id="bgo" href="https://apps.apple.com/redeem?ctx=offercodes&id=6761114559&code=PHASE2026"><span>İndir</span></a>
+  <a class="go" id="bgo" href="https://apps.apple.com/redeem?ctx=offercodes&id=6761114559&code=AUFUNS"><span>İndir</span></a>
 </div>
 
 <header class="head wrap">
@@ -517,7 +517,7 @@ var I={"lang": "tr", "hlang": "tr", "L": {"ios": ["Bir ay ücretsiz al", "Tek do
   /* ---------- Plattform ---------- */
   var ua=navigator.userAgent||"";
   var plat=q.get("p")||((/iPhone|iPad|iPod/i.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1))?"ios":/Android/i.test(ua)?"android":"desk");
-  var IOS="https://apps.apple.com/redeem?ctx=offercodes&id=6761114559&code=PHASE2026";
+  var IOS="https://apps.apple.com/redeem?ctx=offercodes&id=6761114559&code=AUFUNS";
   var AND="https://play.google.com/store/apps/details?id=com.vergeapp.verge";
   function fillCtas(){
     var L=I.L;
@@ -543,7 +543,7 @@ var I={"lang": "tr", "hlang": "tr", "L": {"ios": ["Bir ay ücretsiz al", "Tek do
     var mini;
     if(plat==="android"){
       mini='<a class="cta" href="'+AND+'">'+L.and+'</a>'+
-           '<p class="minicode">'+L.miniCode+' <b class="codetxt">PHASE2026</b> '+
+           '<p class="minicode">'+L.miniCode+' <b class="codetxt">AUFUNS</b> '+
            '<button type="button" class="copybtn" data-l="'+L.miniCopy+'">'+L.miniCopy+'</button></p>';
     } else {
       mini='<a class="cta" href="'+IOS+'">'+L.ios[0]+'</a>';
@@ -551,7 +551,7 @@ var I={"lang": "tr", "hlang": "tr", "L": {"ios": ["Bir ay ücretsiz al", "Tek do
     document.querySelectorAll("[data-cta-mini]").forEach(function(e){e.innerHTML=mini});
   }
   function codeBox(L){
-    return '<div class="codebox"><span class="code codetxt">PHASE2026</span>'+
+    return '<div class="codebox"><span class="code codetxt">AUFUNS</span>'+
       '<button type="button" class="copybtn" data-l="'+L.copy+'">'+L.copy+'</button></div>';
   }
   function show(p){plat=p;document.querySelectorAll(".plat").forEach(function(e){e.classList.toggle("on",e.id==="p-"+p)});
@@ -565,7 +565,7 @@ var I={"lang": "tr", "hlang": "tr", "L": {"ios": ["Bir ay ücretsiz al", "Tek do
   document.addEventListener("click",function(ev){
     var cp=ev.target.closest&&ev.target.closest(".copybtn"); if(!cp)return;
     var done=I.copied, base=cp.getAttribute("data-l");
-    (navigator.clipboard?navigator.clipboard.writeText("PHASE2026"):Promise.reject()).then(function(){cp.textContent=done},function(){
+    (navigator.clipboard?navigator.clipboard.writeText("AUFUNS"):Promise.reject()).then(function(){cp.textContent=done},function(){
       var box=cp.parentNode.querySelector(".codetxt");
       var r=document.createRange();r.selectNodeContents(box);var sel=getSelection();sel.removeAllRanges();sel.addRange(r);
       try{document.execCommand("copy");cp.textContent=done}catch(e){}});
