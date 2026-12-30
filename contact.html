@@ -2,6 +2,17 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<script>/* Sprachwahl: zeigt die Seite in der Sprache des Geraets. Suchmaschinen und Wechsel innerhalb der Website bleiben unberuehrt */
+(function(){try{
+if(/bot|crawl|spider|slurp|Google-|GoogleOther|Lighthouse|facebookexternalhit/i.test(navigator.userAgent))return;
+var S=" en es fr it pl pt nl sv da no fi is tr ",A={nb:"no",nn:"no",ca:"es",eu:"es",gl:"es"},q=new URLSearchParams(location.search),w=q.get("lang"),
+N=w?[w]:(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language]),t="";
+if(!w&&document.referrer.indexOf(location.origin+"/")===0)return;
+if(!N[0])return;
+for(var i=0;i<N.length&&!t;i++){var c=String(N[i]).toLowerCase();if(/^(de|gsw)/.test(c))return;c=c.slice(0,2);c=A[c]||c;if(S.indexOf(" "+c+" ")>-1)t=c}
+if(!t){if(w)return;t="en"}
+q.delete("lang");var r=q.toString();location.replace("/"+t+location.pathname+(r?"?"+r:"")+location.hash);
+}catch(e){}})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <style>:root{color-scheme:only light}@media (prefers-color-scheme:dark){:root{color-scheme:only light}}</style>
